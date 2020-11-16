@@ -1,0 +1,1 @@
+Na razie nie ma zasad - ale pewni je wypracujemy
